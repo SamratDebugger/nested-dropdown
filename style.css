@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 20px;
+}
+
+.services {
+    position: relative;
+}
+
+.services ul {
+    position: absolute;
+}
+
+.services:hover>ul {
+
+    display: block;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(14, 0, 14);
+    font-size: 40px;
+}
+
+a:hover {
+    color: red;
+}
+
+.services ul {
+    display: none;
+}
+
+.web {
+    position: relative;
+}
+
+.web ul {
+    position: absolute;
+    left: 200px;
+}
+
+.web ul {
+    display: none;
+}
+
+.web:hover>ul {
+    display: block;
+}
